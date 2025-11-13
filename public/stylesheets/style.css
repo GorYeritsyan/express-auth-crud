@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* font-family: sans-serif; */
+  font: 16px "Lucida Grande", Helvetica, Arial, sans-serif;
+}
+
+.container {
+  max-width: 1440px;
+  margin: auto;
+  width: 100%;
+}
+
+a {
+  color: #1f1f1f;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #00b7ff;
+}
+
+ul,
+li {
+  list-style: none;
+}
+
+header {
+  background-color: #f1f1f1;
+  color: #1f1f1f;
+  padding: 10px;
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+}
+
+header ul {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  /* justify-content: center; */
+  font-weight: 500;
+  width: 100%;
+  gap: 18px;
+}
+
+header ul li {
+  cursor: pointer;
+}
+
+header ul li:hover {
+  color: #00b7ff;
+}
+
+.section {
+  margin-top: 20px;
+}
+
+.users-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.user-card {
+  padding: 12px 18px;
+  border-radius: 8px;
+  border: 1px solid gray;
+  width: fit-content;
+  gap: 4px;
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+}
+
+.user-card .btns {
+  width: 100%;
+  display: flex;
+  margin-top: 12px;
+  /* justify-content: space-between; */
+  gap: 8px;
+}
+
+.user-card .btns button {
+  width: 100%;
+  padding: 6px 12px;
+  border: none;
+  background-color: #00b7ff;
+  color: white;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.user-card .btns button:hover {
+  background-color: #01a8ea;
+}
+
+.user-card .btns .delete-btn {
+  background-color: rgb(241, 53, 53);
+}
+
+.user-card .btns .delete-btn:hover {
+  background-color: rgb(223, 51, 51);
+}
+
+/* Form  */
+form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 360px;
+}
+
+form input {
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: 1px solid gray;
+  outline: none;
+  font-size: 16px;
+}
+
+form button {
+  padding: 10px;
+  border-radius: 4px;
+  background-color: #00b7ff;
+  color: white;
+  font-weight: 600;
+  border: none;
+  font-size: 16px;
+}
+
+form button:hover {
+  background-color: #01a8ea;
+  cursor: pointer;
+}
+
+form input:focus {
+  outline: 2px solid #00b7ff;
+  border-color: #00b7ff;
+}

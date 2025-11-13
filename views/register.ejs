@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+  </head>
+  <body>
+    <%-include('header') %>
+    <section class="section">
+      <div class="container">
+        <h1><%= title %></h1>
+
+        <form action="/register" method="post">
+          <input placeholder="Name" name="name" type="text" />
+          <input placeholder="Email" name="email" type="text" />
+          <input placeholder="Password" name="password" type="password" />
+          <input
+            placeholder="Repeat Password"
+            name="repeatPassword"
+            type="password"
+          />
+
+          <button>Register</button>
+        </form>
+      </div>
+    </section>
+
+    <script src="/javascripts/index.js"></script>
+  </body>
+</html>
